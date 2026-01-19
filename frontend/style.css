@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7f9fc;
+  color: #0f172a;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+.logo-box {
+  background: #0f172a;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.brand {
+  margin-left: 10px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #475569;
+}
+
+.nav-btn {
+  background: #0f172a;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  padding: 80px 60px;
+}
+
+.badge {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero p {
+  color: #475569;
+  max-width: 520px;
+}
+
+.hero-actions button {
+  margin-right: 12px;
+}
+
+.primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+}
+
+.secondary {
+  background: #e2e8f0;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+}
+
+.hero-meta span {
+  margin-right: 20px;
+  font-size: 13px;
+  color: #475569;
+}
+
+/* MOCK CARD */
+.mock-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.08);
+}
+
+.mock-card .row,
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.total {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 10px;
+}
+
+/* COPY CHECK */
+.copy-check {
+  background: #f1f5f9;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.form-card {
+  background: white;
+  max-width: 520px;
+  margin: auto;
+  padding: 32px;
+  border-radius: 16px;
+}
+
+.field {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.field label {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+
+.upload-box {
+  display: block;
+  border: 2px dashed #c7d2fe;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+.full {
+  width: 100%;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* WHY */
+.why {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.why-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+footer {
+  background: #0f172a;
+  color: #cbd5f5;
+  text-align: center;
+  padding: 20px;
+}

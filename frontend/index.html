@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Copy Check | Lifelong Learners</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-left">
+    <div class="logo-box">
+      <!-- logo later from assets -->
+      LL
+    </div>
+    <span class="brand">Lifelong Learners</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">AI Copy Check</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <button class="nav-btn">AI Copy Check</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <span class="badge">Trusted by 10,000+ CA Students</span>
+
+    <h1>
+      AI-Powered Answer<br/>
+      Sheet Evaluation for<br/>
+      <span>CA Students</span>
+    </h1>
+
+    <p>
+      Upload your handwritten answer sheet and get chapter-wise
+      marks and detailed feedback within seconds.
+    </p>
+
+    <div class="hero-actions">
+      <button class="primary">Upload Answer Sheet</button>
+      <button class="secondary">How it Works</button>
+    </div>
+
+    <div class="hero-meta">
+      <span>✔ 100% Free</span>
+      <span>✔ Marks are indicative only</span>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="mock-card">
+      <h4>Answer Sheet Analysis</h4>
+
+      <div class="row">
+        <span>Question 1</span><span>8/10</span>
+      </div>
+      <div class="row">
+        <span>Question 2</span><span>6/10</span>
+      </div>
+      <div class="row">
+        <span>Question 3</span><span>9/10</span>
+      </div>
+
+      <div class="total">
+        <span>Total Score</span><strong>23 / 30</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI COPY CHECK -->
+<section class="copy-check">
+  <h2>AI Copy Check</h2>
+  <p>Upload your handwritten answer sheet and get instant AI-powered evaluation.</p>
+
+  <div class="form-card">
+    <div class="field">
+      <label>Exam Level</label>
+      <select id="exam">
+        <option>Select exam level</option>
+        <option>CA Foundation</option>
+        <option>CA Inter</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Subject</label>
+      <select disabled>
+        <option>Business Law</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Chapter / Portion</label>
+      <select disabled>
+        <option>Chapter 1 + 2 (Portion 1)</option>
+      </select>
+      <small>Chapter-wise evaluation coming soon</small>
+    </div>
+
+    <label class="upload-box">
+      <input type="file" id="pdfUpload" accept="application/pdf" hidden />
+      <div>
+        <strong>Click to upload or drag & drop</strong>
+        <span>PDF files only (max 10MB)</span>
+        <p id="fileName"></p>
+      </div>
+    </label>
+
+    <button id="checkBtn" class="primary full">
+      Check Answer Sheet
+    </button>
+
+    <p id="status" class="status"></p>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <h2>Why Use AI Copy Check?</h2>
+  <p>Designed specifically for CA students to prepare smarter.</p>
+
+  <div class="why-grid">
+    <div class="why-card">
+      ⚡
+      <h4>Fast Evaluation</h4>
+      <p>Get results within seconds.</p>
+    </div>
+
+    <div class="why-card">
+      📘
+      <h4>Institute Model Answers</h4>
+      <p>Based on ICAI & coaching guidelines.</p>
+    </div>
+
+    <div class="why-card">
+      🔒
+      <h4>No Login Required</h4>
+      <p>Privacy protected.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Lifelong Learners India</p>
+</footer>
+
+<script src="https://unpkg.com/tesseract.js@5.0.5/dist/tesseract.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+(Total Marks: 30 Marks)
+
+Question 1  (5 Marks)
+Explain the types of laws in the Indian Legal System considering the Indian Regulatory Framework.
+Answer 1
+The laws in the Indian legal system could be broadly classified as follows:
+Criminal Law
+Criminal law is concerned with laws pertaining to violations of the rule of law or public wrongs and punishment of the same. Criminal Law is governed under the Indian Penal Code, 1860, and the Code of Criminal Procedure, 1973 (CrPC). The Indian Penal Code, 1860, defines the crime, its nature, and punishments whereas the Criminal Procedure Code, 1973, defines exhaustive procedure for executing the punishments of the crimes.
+Murder, rape, theft, fraud, cheating and assault are some examples of criminal offences under the law.
+Civil Law
+Matters of disputes between individuals or organisations are dealt with under Civil Law. Civil courts enforce the violation of certain rights and obligations through the institution of a civil suit. Civil law primarily focuses on dispute resolution rather than punishment. The act of process and the administration of civil law are governed by the Code of Civil Procedure, 1908 (CPC). Civil law can be further classified into Law of Contract, Family Law, Property Law, and Law of Tort.
+Some examples of civil offences are breach of contract, non-delivery of goods, non-payment of dues to lender or seller defamation, breach of contract, and disputes between landlord and tenant.
+Common Law
+A judicial precedent or a case law is common law. A judgment delivered by the Supreme Court will be binding upon the courts within the territory of India under Article 141 of the Indian Constitution. The doctrine of Stare Decisis is the principle supporting common law. It is a Latin phrase that means “to stand by that which is decided.” The doctrine of Stare Decisis reinforces the obligation of courts to follow the same principle or judgement established by previous decisions while ruling a case where the facts are similar or “on all four legs” with the earlier decision.
+Principles of Natural Justice
+Natural justice, often known as Jus Natural deals with certain fundamental principles of justice going beyond written law. Nemo judex in causa Sua (Literally meaning “No one should be made a judge in his own cause, and it’s a Rule against Prejudice), Audi alteram partem (Literally meaning “hear the other party or give the other party a fair hearing), and reasoned decision are the rules of Natural Justice. A judgement can override or alter a common law, but it cannot override or change the statute.
+
+Question 2 (5 Marks)
+Ishaan, aged 16 years, was studying in an engineering college. On 1st March, 2018 he took a loan of Rs. 2 lakhs from Vishal for the payment of his college fee and agreed to pay by 30th May, 2019. Ishaan possesses assets worth Rs. 15 lakhs. On due date Ishaan fails to pay back the loan to Vishal. Vishal now wants to recover the loan from Ishaan out of his assets. Decide whether Vishal would succeed referring to the provisions of the Indian Contract Act, 1872.
+Answer 2
+According to Section 11 of the Indian Contract Act, 1872, every person is competent to contract who is of the age of majority according to the law to which he is subject, and who is of sound mind and is not disqualified from contracting by any law to which he is subject.
+A person who has completed the age of 18 years is a major and otherwise he will be treated as minor. Thus,
+Ishaan who is a minor is incompetent to contract and any agreement with him is void [Mohori Bibi Vs Dharmo Das Ghose 1903].
+Section 68 of the Indian Contract Act, 1872 however, prescribes the liability of a minor for the supply of the things which are the necessaries of life to him. It says that though minor is not personally liable to pay the price of necessaries supplied to him or money lent for the purpose, the supplier or lender will be entitled to claim the money/price of goods or services which are necessaries suited to his condition of life provided that the minor has a property. The liability of minor is only to the extent of the minor’s property. Thus, according to the above provision, Vishal will be entitled to recover the amount of loan given to Ishaan for payment of the college fees from the property of the minor.
+
+Question 3 (5 Marks)
+Mr. JHUTH entered into an agreement with Mr. SUCH to purchase his (Mr. SUCH’s) motor car for Rs. 5,00,000/- within a period of three months. A security amount of Rs. 20,000/- was also paid by Mr. JHUTH to Mr. SUCH in terms of the agreement. After completion of three months of entering into the agreement, Mr. SUCH tried to contract Mr. JHUTH to purchase the car in terms of the agreement. Even after lapse of another three-month period, Mr. JHUTH neither responded to Mr. SUCH, nor to his phone calls. After lapse of another period of six months. Mr. JHUTH contracted Mr. SUCH and denied to purchase the motor car. He also demanded back the security amount of Rs. 20,000/- from Mr. SUCH. Referring to the provisions of the Indian Contract Act, 1872, state whether Mr. SUCH is required to refund the security amount to Mr. JHUTH.
+Also examine the validity of the claim made by Mr. JHUTH, if the motor car would have destroyed by an accident
+within the three month’s agreement period.
+Answer 3
+In terms of the provisions of Section 65 of the Indian Contract Act, 1872, when an agreement is discovered to be void or when a contract becomes void, any person who has received any advantage under such agreement or contract is bound to restore it, or to make compensation for it to the person from whom he received it.
+Referring to the above provision, we can analyse the situation as under.
+The contract is not a void contract. Mr. SUCH is not responsible for Mr. JHUTH’s negligence. Therefore, Mr. SUCH can rescind the contract and retain the security amount since the security is not a benefit received under the contract, it is a security that the purchaser would fulfil his contract and is ancillary to the contract for the sale of the Motor Car.
+Regarding the second situation given in the question, the agreement becomes void due to the destruction of the Motor car, which is the subject matter of the agreement here. Therefore, the security amount received by Mr. SUCH is required to be refunded back to Mr. JHUTH.
+
+Question 4 (5 Marks)
+Mr. Balwant, an old man, by a registered deed of gift, granted certain landed property to Ms. Reema, his daughter. By the terms of the deed, it was stipulated that an annuity of Rs. 20, 000 should be paid every year to Mr. Sawant, who was the brother of Mr. Balwant. On the same day Ms. Reema made a promise to Mr. Sawant and executed in his favor an agreement to give effect to the stipulation. Ms. Reema failed to pay the stipulated sum. In an action against her by Mr. Sawant, she contended that since Mr. Sawant had not furnished any consideration, he has no right of action.
+Examining the provisions of the Indian Contract Act, 1872, decide, whether the contention of Ms. Reema is valid?
+Answer 4
+In India, consideration may proceed from the promise or any other person who is not a party to the contract. The definition of consideration as given in section 2(d) makes that proposition clear. According to the definition, when at the desire of the promisor, the promisee or any other person does something such an act is consideration. In other words, there can be a stranger to a consideration but not stranger to a contract.
+In the given problem, Mr. Balwant has entered into a contract with Ms. Reema, but Mr. Sawant has not given any consideration to Ms. Reema but the consideration did flow from Mr. Balwant to Ms. Reema and such consideration from third party is sufficient to tthe enforcethe promise of Ms. Reema, the daughter, to pay an annuity to Mr. Sawant. Further the deed of gift and the promise made by Ms. Reema to Mr. Sawant to pay the aannuity 
+wereexecuted simultaneously and therefore they should be regarded as one transaction and there was sufficient consideration for it.
+Thus, a stranger to the contract cannot enforce the contract but a stranger to the consideration may enforce it. Hence, the contention of Ms. Reema is not valid.
+
+Question 5 (5 Marks)
+Mr. Sohan, a wealthy individual provided a loan of Rs. 80,000 to Mr. Mukesh on 26th February, 2023. The borrower, Mr. Mukesh asked for a further loan of Rs. 1,50,000.
+Mr. Sohan agreed but provided the loan in parts on different dates. He provided Rs. 1,00,000 on 28th February, 2023 and remaining Rs. 50,000 on 3rd March, 2023.
+On 10th March, 2023 Mr. Mukesh while paying off part Rs. 75,000 to Mr. Sohan insisted that the lender should adjust Rs. 50,000 towards the loan taken on 3rd March, 2023 and balance as against the loan on 26th February, 2023.
+Mr. Sohan objected to this arrangement and asked the borrower to adjust in the order of date of borrowal of funds.
+Now you decide:
+(i)	Whether the contention of Mr. Mukesh correct or otherwise as per the provisions of the Indian Contract Act, 1872?
+(ii)	What would be the answer in case the borrower does not insist on such order of adjustment of repayment?
+(iii)	What would be the mode of adjustment/appropriation of such part payment in case neither Mr. Sohan nor Mr. Mukesh insist on any order of adjustment on their part?
+Answer 5
+Appropriation of Payments: In case where a debtor owes several debts to the same creditor and makes payment, which is not sufficient to discharge all the debts, the payment shall be appropriated (i.e. adjusted against the debts) as per the provisions of Section 59 to 61 of the Indian Contract Act, 1872.
+(i)	As per the provisions of 59 of the Act, where a debtor owing several distinct debts to one person, makes a payment to him either with express intimation or under circumstances implying that the payment is to be applied to the discharge of some particular debt, the payment, if accepted, must be applied accordingly. Therefore, the contention of Mr. Mukesh is correct, and he can specify the manner of appropriation of repayment of debt.
+(ii)	As per the provisions of 60 of the Act, where the debtor has omitted to intimate and there are no other circumstances indicating to which debt the payment is to be applied, the creditor may apply it at his discretion to any lawful debt actually due and payable to him from the debtor, where its recovery is or is not barred by the law in force for the time being as to the limitation of suits.
+Hence in case Mr. Mukesh fails to specify the manner of appropriation of debt on part repayment, Mr. Sohan the creditor, can appropriate the payment as per his choice.
+(iii)	As per the provisions of 61 of the Act, where neither party makes any appropriation, the payment shall be applied in discharge of the debts in order of time, whether they are or are not barred by the law in force for the time being as to the limitation of suits. If the debts are of equal standing, the payments shall be applied in discharge of each proportionately.
+Hence in case where neither Mr. Mukesh nor Mr. Sohan specifies the manner of appropriation of debt on part repayment, the appropriation can be made in proportion of debts.
+
+Question 6 (5 Marks)
+Explain the circumstances under which a contract of bailment may be terminated under the Indian Contract Act, 1872.
+Answer 6
+A contract of bailment shall terminate under the Indian Contract Act, 1872 in the following circumstances:
+1.	On expiry of stipulated period: If the goods were given for a stipulated period, the contract of bailment shall terminate after the expiry of such period.
+2.	On fulfillment of the purpose: If the goods were delivered for a specific purpose, a bailment shall terminate 
+on the fulfillment of that purpose.
+3.	By Notice:
+(a)	Where the bailee acts in a manner which is inconsistent with the terms of the bailment, the bailor can always terminate the contract of bailment by giving a notice to the bailee.
+(b)	A gratuitous bailment can be terminated by the bailor at any time by giving a notice to the bailee. However, the termination should not cause loss to the bailee in excess of the benefit derived by him. In case the loss exceeds the benefit derived by the bailee, the bailor must compensate the bailee for such a loss (Sec. 159).
+4.	By death: A gratuitous bailment terminates upon the death of either the bailor or the bailee.
+5.	Destruction of the subject matter: A bailment is terminated if the subject matter of the bailment is destroyed or there is a change is in the nature of goods which makes it impossible to be used for the purpose of bailment
