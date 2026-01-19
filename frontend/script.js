@@ -3,13 +3,10 @@ const fileName = document.getElementById("fileName");
 const btn = document.getElementById("checkBtn");
 const status = document.getElementById("status");
 
-// Result card (same mock-card)
 const resultCard = document.querySelector(".mock-card");
 
-// 🔒 HIDE RESULT ON PAGE LOAD
 resultCard.style.display = "none";
 
-/* ================= FILE NAME ================= */
 
 pdfInput.addEventListener("change", () => {
   if (pdfInput.files.length) {
@@ -17,7 +14,6 @@ pdfInput.addEventListener("change", () => {
   }
 });
 
-/* ================= MAIN FLOW ================= */
 
 btn.onclick = async () => {
   if (!pdfInput.files.length) {
@@ -62,7 +58,6 @@ btn.onclick = async () => {
   }
 };
 
-/* ================= PDF + OCR ================= */
 
 async function extractTextFromPDF(file) {
   const pdfjsLib = window["pdfjs-dist/build/pdf"];
@@ -98,15 +93,12 @@ async function extractTextFromPDF(file) {
   return fullText;
 }
 
-/* ================= RESULT UI ================= */
 
 function renderResult(data) {
-  // 👀 SHOW RESULT ONLY AFTER EVALUATION
   resultCard.style.display = "block";
 
   let total = data.marks ?? 0;
 
-  // 6 questions table (UI only)
   resultCard.innerHTML = `
     <h4>Answer Sheet Analysis</h4>
 

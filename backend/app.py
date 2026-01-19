@@ -32,7 +32,6 @@ def evaluate():
         if not student_text:
             return jsonify({"error": "Empty answer sheet"}), 400
 
-        # Save student copy for audit/debug
         save_student_copy(student_text)
 
         model_answer_text = load_model_answer()

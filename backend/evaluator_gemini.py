@@ -2,10 +2,9 @@ import os
 from google import genai
 from utils.json_sanitizer import extract_json_safe
 
-# Gemini client (new SDK)
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
-MODEL_NAME = "models/gemini-2.5-flash-lite"  # free + stable
+MODEL_NAME = "models/gemini-2.5-flash-lite"  
 
 
 def evaluate_answer_sheet(student_text: str, model_answer_text: str) -> dict:
@@ -75,7 +74,6 @@ STUDENT ANSWER:
 
     parsed = extract_json_safe(response.text)
 
-    # Safety recalculation
     questions = parsed.get("questions", {})
     total = sum(q.get("marks", 0) for q in questions.values())
 
